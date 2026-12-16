@@ -43,6 +43,12 @@ docker compose ps
 
 The dashboard listens on container port 8088. The Compose file does not publish that port on the Docker host; access it only through the trusted external network. The bridge has no password authentication, so do not add broad or public client ranges. Telemetry-only CIDRs can be configured separately.
 
+## CPU limit observed on the SHIELD TV
+
+The currently running `shield-firetraps-btcminer` container reports Docker `NanoCpus=2000000000`. This is a hard ceiling of `2.0` CPUs: up to **200% of one logical CPU core**, or the equivalent of two logical cores. It is a maximum, not reserved CPU time.
+
+This repository's Compose example does not currently apply that limit automatically. To reproduce it for this service, add `cpus: 2.0` under `services.miner` before deployment.
+
 ## Persistent data and privacy
 
 The named `miner-data` volume stores endpoint, worker, and autostart settings. Keep it local and do not commit or copy it into a repository. The active Shield volume was deliberately not included. No secrets, live environment values, private addresses, logs, container image archive, or mining history are included.
