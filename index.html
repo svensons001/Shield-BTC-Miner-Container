@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BTC Miner · Control</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="brand"><span class="mark">₿</span><div><div class="eyebrow">SV2 · CPU NODE</div><h1>Miner Control</h1></div></div><div class="live"><i id="lamp"></i><span id="status">VERBINDE…</span></div></header>
+    <section class="hero"><div><p class="eyebrow">LIVE HASHRATE</p><div class="rate"><strong id="rate">—</strong><span>H/s</span></div><div class="subtle" id="endpoint">Noch nicht verbunden</div></div><div class="spark" aria-hidden="true"><svg viewBox="0 0 360 110" preserveAspectRatio="none"><path d="M0 85 C24 78 32 80 52 67 S84 70 102 51 S133 59 151 43 S185 55 205 30 S241 44 263 26 S300 42 320 15 S342 26 360 8"/></svg></div></section>
+    <section class="cards"><article><span class="label">GEHASHte NONCES</span><b id="hashes">0</b><small>gesamt</small></article><article><span class="label">AKZEPTIERT</span><b class="good" id="accepted">0</b><small>Shares</small></article><article><span class="label">ABGELEHNT</span><b class="bad" id="rejected">0</b><small>Shares</small></article><article><span class="label">LAUFZEIT</span><b id="uptime">00:00:00</b><small id="worker">Worker —</small></article></section>
+    <section class="panel"><div class="panel-head"><div><p class="eyebrow">MINER SESSION</p><h2>Verbindung konfigurieren</h2></div><span class="pill">STRATUM V2</span></div><form id="controls"><label>JDC Endpoint<input id="endpointInput" placeholder="192.0.2.1:34265" required inputmode="url"></label><label>Worker Name<input id="workerInput" placeholder="ubuntu-miner" required maxlength="128"></label><label class="autostart"><input id="autostartInput" type="checkbox"><span><strong>Mining-Autostart nach Container- oder LXC-Neustart</strong><small>Startet Mining mit diesem Endpoint und Worker, solange aktiviert.</small></span></label><div class="actions"><button id="start" type="submit"><span>▶</span> Miner starten</button><button id="stop" type="button" class="stop" disabled>■ Stoppen</button><span id="feedback" role="status"></span></div></form></section>
+    <footer><span><i class="secure"></i> Lokale Verbindung · 127.0.0.1</span><span>Experimenteller Miner · keine Profitabilitätsaussage</span></footer>
+  </main><script src="/app.js"></script>
+</body></html>
