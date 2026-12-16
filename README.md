@@ -4,6 +4,12 @@ ARM64 Docker packaging for the experimental Stratum V2 CPU miner observed in the
 
 The inspected container used image `btcminer-sv2:0.1.1-7`, ran as an ARM64 Debian container, attached to a pre-created external Docker network, and persisted UI settings in a named volume. This repository reproduces the deployment shape without copying the live volume, pool endpoint, worker identity, container IP, Docker logs, or other runtime data.
 
+## Related deployments
+
+- [BTC Miner Raspberry Pi Container](https://github.com/svensons001/BTCMiner-Raspberry-Container) — ARM64 Docker deployment for Raspberry Pi.
+- [BTC Miner x86_64 Container](https://github.com/svensons001/BTCMiner-x86_64-Container) — single-service Docker deployment for amd64.
+- [Proxmox BTC Miner LXC Helper](https://github.com/svensons001/proxmox-btcminer-helper) — native Ubuntu LXC alternative; it does not install Docker.
+
 ## Included
 
 - ARM64 Debian package `btcminer-sv2_0.1.1-7_arm64.deb` — associated project: [VirtusVerbis/BTC_Anrdoid_Miner](https://github.com/VirtusVerbis/BTC_Anrdoid_Miner)
