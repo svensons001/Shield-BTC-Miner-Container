@@ -6,7 +6,7 @@ The inspected container used image `btcminer-sv2:0.1.1-7`, ran as an ARM64 Debia
 
 ## Included
 
-- ARM64 Debian package `btcminer-sv2_0.1.1-7_arm64.deb`
+- ARM64 Debian package `btcminer-sv2_0.1.1-7_arm64.deb` — associated project: [VirtusVerbis/BTC_Anrdoid_Miner](https://github.com/VirtusVerbis/BTC_Anrdoid_Miner)
 - Dockerfile and entrypoint
 - LAN-restricted dashboard/telemetry bridge
 - Compose file using a pre-created external network and a new named settings volume
