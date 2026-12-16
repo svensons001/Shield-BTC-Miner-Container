@@ -51,4 +51,4 @@ The example dashboard endpoint uses the documentation-only address `192.0.2.1`; 
 
 ## License
 
-The included miner package and this repository's original deployment files are marked MIT. Debian base images and other third-party components remain under their respective licenses. See the package's copyright metadata for the packaged program.
+The root [MIT license](LICENSE) applies only to original deployment and dashboard files authored for this repository by Sven Hotzkow, to the extent those rights are held by him. It does not relicense the included miner package or other third-party files. The package's embedded MIT notice identifies its own copyright holder; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Debian base images and dependencies retain their respective licenses.
