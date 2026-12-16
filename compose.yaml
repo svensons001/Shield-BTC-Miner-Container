@@ -1,0 +1,29 @@
+services:
+  miner:
+    platform: linux/arm64
+    build:
+      context: .
+    image: shield-btcminer:0.1.1-7-arm64
+    restart: unless-stopped
+    environment:
+      BTCMINER_ENDPOINT: ${BTCMINER_ENDPOINT:?Set BTCMINER_ENDPOINT in .env}
+      BTCMINER_WORKER: ${BTCMINER_WORKER:?Set a unique BTCMINER_WORKER in .env}
+      BTCMINER_AUTOSTART: ${BTCMINER_AUTOSTART:-false}
+      BTCMINER_BRIDGE_HOST: 0.0.0.0
+      BTCMINER_BRIDGE_PORT: "8088"
+      BTCMINER_BRIDGE_ALLOWED_CLIENT_CIDRS: ${BTCMINER_BRIDGE_ALLOWED_CLIENT_CIDRS:?Set trusted dashboard client CIDRs}
+      BTCMINER_BRIDGE_TELEMETRY_ALLOWED_CLIENT_CIDRS: ${BTCMINER_BRIDGE_TELEMETRY_ALLOWED_CLIENT_CIDRS:-}
+      BTCMINER_DEVICE_MODEL: ${BTCMINER_DEVICE_MODEL:-Linux Docker}
+    volumes:
+      - miner-data:/var/lib/btcminer-sv2
+    networks:
+      mining:
+        ipv4_address: ${BTCMINER_CONTAINER_IP:?Set a reserved address on the existing network}
+
+networks:
+  mining:
+    external: true
+    name: ${MINING_NETWORK_NAME:?Set the name of the pre-created Docker network}
+
+volumes:
+  miner-data:
