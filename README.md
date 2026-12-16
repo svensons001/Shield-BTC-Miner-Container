@@ -1,5 +1,7 @@
 # Shield BTC Miner Container
 
+> **Experimental software:** This repository packages an experimental BTC mining project for testing and development. It is not production-ready.
+
 ARM64 Docker packaging for the experimental Stratum V2 CPU miner observed in the Firetraps Alpine VM on an NVIDIA SHIELD TV.
 
 The inspected container used image `btcminer-sv2:0.1.1-7`, ran as an ARM64 Debian container, attached to a pre-created external Docker network, and persisted UI settings in a named volume. This repository reproduces the deployment shape without copying the live volume, pool endpoint, worker identity, container IP, Docker logs, or other runtime data.
