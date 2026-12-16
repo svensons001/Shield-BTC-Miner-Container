@@ -1,0 +1,5 @@
+.env
+*.log
+settings.json
+.git
+target/
