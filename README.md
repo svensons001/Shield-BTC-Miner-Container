@@ -8,11 +8,11 @@ The inspected container used image `btcminer-sv2:0.1.1-7`, ran as an ARM64 Debia
 
 ## Included
 
-- ARM64 Debian package `btcminer-sv2_0.1.1-7_arm64.deb` — associated project: [VirtusVerbis/BTC_Anrdoid_Miner](https://github.com/VirtusVerbis/BTC_Anrdoid_Miner)
+- ARM64 Debian package `btcminer-sv2_0.1.1-7_arm64.deb` â associated project: [VirtusVerbis/BTC_Anrdoid_Miner](https://github.com/VirtusVerbis/BTC_Anrdoid_Miner)
 - Dockerfile and entrypoint
 - LAN-restricted dashboard/telemetry bridge
 - Compose file using a pre-created external network and a new named settings volume
-- MIT license
+- PolyForm Noncommercial License 1.0.0
 
 The package was recovered from the matching `btcminer-sv2:0.1.1-7` image layer. Its non-executable documentation examples and maintainer contact were sanitized before bundling; the miner binaries are unchanged. SHA-256:
 
@@ -59,4 +59,4 @@ The example dashboard endpoint uses the documentation-only address `192.0.2.1`; 
 
 ## License
 
-The root [MIT license](LICENSE) applies only to original deployment and dashboard files authored for this repository by Sven Hotzkow, to the extent those rights are held by him. It does not relicense the included miner package or other third-party files. The package's embedded MIT notice identifies its own copyright holder; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Debian base images and dependencies retain their respective licenses.
+The root [PolyForm Noncommercial License 1.0.0](LICENSE) applies only to original deployment and dashboard files authored for this repository by Sven Hotzkow, to the extent those rights are held by him. It does not relicense the included miner package or other third-party files. The package's embedded MIT notice identifies its own copyright holder; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Debian base images and dependencies retain their respective licenses.
